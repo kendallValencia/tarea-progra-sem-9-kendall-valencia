@@ -12,26 +12,64 @@ using namespace std;
 
 int main()
 {
-    Cuadrado cuadrado(5);
-	cout << "Lado del cuadrado: 5" << endl;
-	cout <<"Area del cuadrado: " << cuadrado.area() << endl;
-	cout << "Perimetro del cuadrado: " << cuadrado.perimetro() << endl << endl; 
-
-	Circulo circulo(3);
-	cout << "Radio del circulo: 3" << endl;
-	cout << "Area del circulo: " << circulo.area() << endl;
-	cout << "Perimetro del circulo: " << circulo.perimetro() << endl << endl;
-
-	Triangulo triangulo(3, 4, 5, 6, 7);
-	cout << "Base del triangulo: 3" << endl;
-	cout << "Altura del triangulo: 4" << endl;
-	cout << "Lado 1 del triangulo: 5" << endl;
-	cout << "Lado 2 del triangulo: 6" << endl;
-	cout << "Lado 3 del triangulo: 7" << endl;
-	cout << "Area del triangulo: " << triangulo.area() << endl;
-	cout << "Perimetro del triangulo: " << triangulo.perimetro() << endl;
+	int inter = 1;
+	while (inter) {
 
 
+		float lado_cuadrado;
+		cout << "ponga el lado del cuadrado: " << "\n";
+		cin >> lado_cuadrado;
+
+		Cuadrado cuadrado(lado_cuadrado);
+		cout << "Lado del cuadrado: 5" << endl;
+		cout << "Area del cuadrado: " << cuadrado.area() << endl;
+		cout << "Perimetro del cuadrado: " << cuadrado.perimetro() << endl << endl;
+
+		float radio_circulo;
+		cout << "ponga el radio del circulo: " << "\n";
+		cin >> radio_circulo;
+
+		Circulo circulo(radio_circulo);
+		cout << "Radio del circulo: 3" << endl;
+		cout << "Area del circulo: " << circulo.area() << endl;
+		cout << "Perimetro del circulo: " << circulo.perimetro() << endl << endl;
+
+		float base;
+		float altura;
+		float lado1;
+		float lado2;
+		float lado3;
+
+		cout << "ponga la base del triangulo: " << "\n";
+		cin >> base;
+		cout << "ponga la altura del triangulo: " << "\n";
+		cin >> altura;
+		cout << "ponga el lado 1 del triangulo: " << "\n";
+		cin >> lado1;
+		cout << "ponga el lado 2 del triangulo: " << "\n";
+		cin >> lado2;
+		cout << "ponga el lado 3 del triangulo: " << "\n";
+		cin >> lado3;
+
+		Triangulo triangulo(base,altura,lado1,lado1,lado3);
+		cout << "Base del triangulo: "<<base << endl;
+		cout << "Altura del triangulo: "<<altura << endl;
+		cout << "Lado 1 del triangulo: "<<lado1 << endl;
+		cout << "Lado 2 del triangulo: "<<lado1 << endl;
+		cout << "Lado 3 del triangulo: "<<lado3 << endl;
+		cout << "Area del triangulo: " << triangulo.area() << endl;
+		cout << "Perimetro del triangulo: " << triangulo.perimetro() << endl;
+
+		string op;
+		cout << "desea continuar?: si o no?" << endl;
+		cin >> op;
+		if (op == "No" || op == "no")
+		{
+			inter = 0;
+		}
+		system("pause");
+		system("cls");
+	}
 	return 0;
 }
 
